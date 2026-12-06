@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-06T23:06:46.598Z",
+  "slug": "alignpersonaltraining",
+  "name": "Align Personal Training and Nutrition Coaching",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Gyms & fitness studios",
+    "niche": "gyms & fitness studios",
+    "group": "Fitness & education"
+  },
+  "contact": {
+    "phone": "+6433589667",
+    "email": "eleanor_browne@outlook.com",
+    "address": "567 Wairakei Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/334543960038267",
+    "linkedin": "https://www.linkedin.com/pub/eleanor-marshall/49/7a4/5ab"
+  },
+  "about": {
+    "overview": "Over the years, I have met many personal trainers and I noticed that so many of them REALLY wanted to be a personal trainer. Some had experienced a high level of sport and naturally gravitated to PT...",
+    "tagline": "RESOURCES",
+    "services": [
+      "I never wanted to be a Personal Trainer...",
+      "Weight loss / body fat reduction",
+      "Hormones",
+      "Stress",
+      "Easter",
+      "Magnesium"
+    ]
+  },
+  "before": {
+    "url": "https://www.alignpersonaltraining.com/resources",
+    "domain": "alignpersonaltraining.com",
+    "finalUrl": "https://www.alignpersonaltraining.com/resources",
+    "title": "RESOURCES",
+    "pages": 50,
+    "score": 96,
+    "assessedAt": "2026-12-06T11:00:05.849Z",
+    "issues": [
+      {
+        "id": "no-viewport",
+        "title": "Not mobile-friendly",
+        "evidence": "The page has no responsive viewport tag, so phones show a shrunken desktop layout."
+      },
+      {
+        "id": "legacy-markup",
+        "title": "Built with legacy page techniques",
+        "evidence": "16 deprecated tags and 5 layout tables found (modern sites use responsive CSS)."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "broken-links",
+        "title": "Broken links",
+        "evidence": "1 of 8 checked links fail, e.g. https://www.alignpersonaltraining.com/cdn-cgi/l/email-protection."
+      },
+      {
+        "id": "weak-title",
+        "title": "Weak or missing page title",
+        "evidence": "Title is just \"RESOURCES\"."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/align-personal-training-and-nutrition-coaching/",
+    "repoUrl": "https://github.com/tova-studio/align-personal-training-and-nutrition-coaching",
+    "generator": "claude",
+    "accent": "#128529",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-06T23:06:46.598Z"
+  }
+}
